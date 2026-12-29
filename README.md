@@ -1,6 +1,9 @@
 Fake News Detection Using Machine Learning
 
+Live Demo: "Try Fake News Detection"[click here to open the live application](https://hharikareddydevarapally-png-machine-learning-project-app-hmcvb8.streamlit.app/)
+
 About the Project
+An ML-based web application that classifies news articles as Real or Fake using Natural Language Processing.
 
 This is a beginner-friendly Machine Learning project developed using Python to identify whether a given news article is Fake or Real.
 
@@ -49,6 +52,18 @@ Future Improvements
 - Build a user-friendly web interface
 - Support news verification from URLs
 - Enhance model performance
+
+Model Performance
+Model accuracy: Approximately 98% (based on our test results).
+
+How to Run Locally
+pip install -r requirements.txt
+streamlit run app.py
+
+Deployment
+Hosted using Streamlit Community Cloud.
+
+[click here to open the Live Application](https://hharikareddydevarapally-png-machine-learning-project-app-hmcvb8.streamlit.app/)
 
 Author
 Harika
